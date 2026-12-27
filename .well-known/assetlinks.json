@@ -8,15 +8,5 @@
         "37:B0:0C:54:5B:D8:7E:13:21:26:F7:86:9B:05:0A:7A:39:F0:64:72:44:0D:5B:DD:8C:77:8B:06:9D:0E:22:FC"
       ]
     }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.amsurdev.cotiza3d",
-      "sha256_cert_fingerprints": [
-        "PEGA_AQUI_EL_SHA256_DE_COTIZA3D"
-      ]
-    }
   }
 ]
