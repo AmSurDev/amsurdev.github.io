@@ -8,5 +8,23 @@
         "37:B0:0C:54:5B:D8:7E:13:21:26:F7:86:9B:05:0A:7A:39:F0:64:72:44:0D:5B:DD:8C:77:8B:06:9D:0E:22:FC"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.amsurdev.cotiza3d",
+      "sha256_cert_fingerprints": [
+        "89:DC:18:13:E6:57:62:6E:4E:A7:1B:9C:6D:2B:37:59:D0:14:1B:EE:5F:AE:96:76:FD:E0:A5:73:65:F4:33:F3"
+      ]
+    }
   }
 ]
+```[cite: 9]
+
+### Qué revisar después de guardar
+* **Comas y corchetes:** asegurate de que haya una coma `,` entre el bloque de Detectorismo y el de Cotiza3D, y **ninguna** coma después del último `}`.
+* **Deploy en verde:** esperá a que termine GitHub Pages y comprobá con `view-source:[https://amsurdev.github.io/.well-known/assetlinks.json](https://amsurdev.github.io/.well-known/assetlinks.json)` que se vean ambos `package_name`[cite: 5, 7, 9].
+* **Revalidación en Android:** desinstalá **Cotiza3D**, borrá la caché de Chrome si sigue trabada y reinstalá el APK del paquete nuevo[cite: 9].
+
+Si con eso sigue apareciendo la barra arriba en Cotiza3D, lo más probable es que el `Cotiza3D.apk` instalado no coincida con el `manifest.json` / `asset_statements` del paquete o que Android tenga en caché la verificación previa del dominio. ¿Querés que revisemos si el problema es de caché o del paquete?
