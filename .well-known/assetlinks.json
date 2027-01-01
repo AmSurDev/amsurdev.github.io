@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.amsurdev.detectorismoglobal",
@@ -10,12 +12,18 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.amsurdev.cotiza3d",
       "sha256_cert_fingerprints": [
-        "89:DC:18:13:E6:57:62:6E:4E:A7:1B:9C:6D:2B:37:59:D0:14:1B:EE:5F:AE:96:76:FD:E0:A5:73:65:F4:33:F3"
+        "89:DC:18:13:E6:57:62:6E:4E:A7:1B:9C:6D:2B:37:59:D0:14:1B:EE:5F:AE:96:76:FD:E0:A5:73:65:F4:33:F3",
+        "05:75:79:4B:F6:23:77:94:F1:7B:2D:93:C7:EF:23:E1:55:38:56:4C:86:02:1D:EA:8B:04:40:07:DE:28:68:0F",
+        "7B:8E:AA:55:27:3E:AE:58:B3:FE:4F:C6:75:84:F5:2F:B9:87:E2:C3:1A:A4:8B:AB:57:DC:47:68:EA:A2:D5:06",
+        "37:87:EE:CA:8D:E2:39:69:0A:FD:F3:71:BF:58:40:15:BD:A3:62:83:9B:05:2A:C7:98:68:93:75:D0:2D:70:01"
       ]
     }
   }
